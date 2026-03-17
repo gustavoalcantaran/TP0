@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html id = "html">
+    <head>
+        <meta charset="utf-8">
+        <meta name = "viewport" content="width = device-width">
+        <h1 id = "text1">Gustavo Alcântara do Nascimento</h1>
+        <link rel="stylesheet" href="index.css">
+        <img id = "img2" class="segunda" src = "CABULOSO.svg" alt = "CRUZEIRO ESPORTE CLUBE" width = "100" height = "100" >
+    </head>
+    
+    <img id = "img" class="primeira" src = "Eu.jpeg" alt = "Eu" width = "300" height = "500">
+    <body>
+        <p id = "text2">Meu nome é Gustavo , tenho 22 anos e faço Engenharia da Computação no CEFET-MG.
+            Nasci e cresci no interior de MG, em uma cidade chamada Diamantina. Quando terminei o ensino médio me mudei para 
+            Belo Horizonte e logo depois de 1 ano morando aqui, comecei a faculdade.
+        </p>
+        <button id = "button" type = "button">SURPRESA ? 🎈</button>
+        <script>
+            const image = document.querySelector('img');
+            const button = document.querySelector('button');
+            button.addEventListener('click', ()=>{
+                if (image.src.match("Eu.jpeg")){
+                    image.src = "outro eu.jpeg";
+                    image.alt = "Outro eu";
+                }
+                else{
+                    image.src = "Eu.jpeg";
+                    image.alt = "Eu";
+                }
+                newAudio = new Audio("click.mp3");
+                newAudio.play();
+                const btn = document.getElementById("button");
+                btn.style.display = "none";
+                const box = document.getElementById("text1");
+                const box2 = document.getElementById("text2");
+                const html = document.getElementById("html");
+                const disco = setInterval(function(){
+                    box.style.color = "rgb(" + Math.floor(Math.random() * 256) + "," + Math.floor(Math.random() * 256) + "," + Math.floor(Math.random() * 256) + ")";
+                    box2.style.color = "rgb(" + Math.floor(Math.random() * 256) + "," + Math.floor(Math.random() * 256) + "," + Math.floor(Math.random() * 256) + ")";
+                    html.style.backgroundColor = "rgb(" + Math.floor(Math.random() * 256) + "," + Math.floor(Math.random() * 256) + "," + Math.floor(Math.random() * 256) + ")";
+                    box2.style.backgroundColor = html.style.backgroundColor;
+                    box.style.backgroundColor = html.style.backgroundColor;
+                }, 100);
+                /*for(let i = 0; i < 100; i++){
+                    alert("Não tira ponto pfv");
+                }*/
+                
+            })
+        </script>
+    </body>
+</html>
