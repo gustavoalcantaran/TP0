@@ -33,7 +33,7 @@ html{
     position : relative;
 }
 button{
-    padding: 5px;
+    padding: 10px;
     background-color: blue;
     color: white;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
